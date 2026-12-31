@@ -63,7 +63,7 @@ Skill の認識条件、symlink、異常 entry、並び順、出力形式は、�
 リポジトリ内の既存コードや package 境界も互換対象にしない。
 
 CLI 名と Go module は、別の決定がない限り `skills-reconcile` と
-`github.com/y-writings/skills-reconcile` を使用する。
+`github.com/yororaji/skills-reconcile` を使用する。
 
 ## 最初の完了条件
 
