@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/y-writings/skills-reconcile/internal/discovery"
+	"github.com/yororaji/skills-reconcile/internal/discovery"
 )
 
 const helpText = `Usage:

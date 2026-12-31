@@ -7,7 +7,7 @@
 - Before product or implementation work, read `docs/plan/README.md`, `docs/plan/cli-contract.md`, and the plan document relevant to the task.
 - Treat only behavior explicitly approved in `docs/plan/**` as product authority. Existing code, tests, previous roadmap IDs, and legacy documents do not define the new product.
 - Do not implement user-facing behavior that has not been approved in `docs/plan/cli-contract.md`.
-- The CLI and Go module remain `skills-reconcile` and `github.com/y-writings/skills-reconcile` unless a later approved contract changes them.
+- The CLI and Go module remain `skills-reconcile` and `github.com/yororaji/skills-reconcile` unless a later approved contract changes them.
 
 ## Current product direction
 
